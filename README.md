@@ -91,7 +91,7 @@ Press **F12** (configurable) or **Ctrl+C** to stop a CLI run.
 
 - `build.bat` → **`dist\E7SSRefresher.exe`** (PyInstaller, one file, templates baked in,
   `--uac-admin` so it prompts for elevation automatically).
-- `release.bat v2.0.8 "what changed"` → builds it and creates a GitHub Release with the exe
+- `release.bat v2.0.9 "what changed"` → builds it and creates a GitHub Release with the exe
   attached (needs the `gh` CLI, authenticated).
 
 ## Configuration (`config.json`)
