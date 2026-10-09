@@ -405,11 +405,6 @@ def run(bot: "Bot"):
             continue
 
         cost = REFRESH_COST
-        if st["skystones_spent"] + cost > budget:
-            log.info("Budget reached (spent %d, next refresh %d, budget %d). Stopping.",
-                     st["skystones_spent"], cost, budget)
-            break
-
         try:
             bot.dismiss_dialog()  # clear any stray popup before acting
             if not V.on_secret_shop_screen(bot.grab(), bot.th):
@@ -421,6 +416,13 @@ def run(bot: "Bot"):
 
             bot.buy_targets()
             if _abort:
+                break
+
+            # Check the budget only after buying, so the shop the final refresh paid for is
+            # still scanned before the run stops.
+            if st["skystones_spent"] + cost > budget:
+                log.info("Budget reached (spent %d, next refresh %d, budget %d). Stopping.",
+                         st["skystones_spent"], cost, budget)
                 break
 
             if not bot.refresh():
