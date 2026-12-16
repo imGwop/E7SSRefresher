@@ -12,6 +12,11 @@ reading or packet manipulation.
 > ⚠️ Automating gameplay may violate Epic Seven's Terms of Service and could put your
 > account at risk. Use at your own discretion.
 
+> **Also in Heirloom.** The same Secret Shop refresher is now built into
+> [Heirloom](https://github.com/imGwop/Heirloom), a gear optimizer and companion for Epic Seven,
+> as its Secret Shop screen. If you already use Heirloom you don't need this app as well;
+> E7SSRefresher stays available here as a small standalone tool.
+
 ## Get it running (2 minutes, no Python)
 
 1. Download **`E7SSRefresher.exe`** from the
